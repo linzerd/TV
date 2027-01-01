@@ -1,282 +1,262 @@
-#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz"
-#EXTINF:-1 tvg-name="北京卫视",BRTV北京卫视[超清HDR]
+#EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_CN.xml.gz"
+#EXTINF:-1 tvg-id="545957" tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/BeiJing.png",BRTV北京卫视[超清HDR]
 http://192.168.2.8:7000/rtp/228.1.1.235:8002
-# #EXTINF:-1 tvg-name="北京卫视",BRTV北京卫视[高清]
-# http://192.168.2.8:7000/rtp/228.1.1.115:8000
 # #EXTINF:-1 tvg-name="北京卫视",BRTV北京卫视[超清]
 # http://192.168.2.8:7000/rtp/228.1.1.234:8002
-#EXTINF:-1 tvg-name="BTV新闻",BRTV新闻[高清]
+#EXTINF:-1 tvg-id="586613" tvg-name="BTV新闻" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_XinWen.png",BRTV新闻[高清]
 http://192.168.2.8:7000/rtp/228.1.1.189:8000
-#EXTINF:-1 tvg-name="BTV影视",BRTV影视[高清]
+#EXTINF:-1 tvg-id="586572" tvg-name="BTV影视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_YingShi.png",BRTV影视[高清]
 http://192.168.2.8:7000/rtp/228.1.1.190:8000
-#EXTINF:-1 tvg-name="BTV文艺",BRTV文艺[高清]
+#EXTINF:-1 tvg-id="586583" tvg-name="BTV文艺" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_WenYi.png",BRTV文艺[高清]
 http://192.168.2.8:7000/rtp/228.1.1.116:8000
-#EXTINF:-1 tvg-name="BTV财经",BRTV财经[高清]
+#EXTINF:-1 tvg-id="586643" tvg-name="BTV财经" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_CaiJing.png",BRTV财经[高清]
 http://192.168.2.8:7000/rtp/228.1.1.197:8000
-#EXTINF:-1 tvg-name="BTV生活",BRTV生活[高清]
+#EXTINF:-1 tvg-id="586659" tvg-name="BTV生活" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_ShengHuo.png",BRTV生活[高清]
 http://192.168.2.8:7000/rtp/228.1.1.198:8000
-# #EXTINF:-1 tvg-name="BTV青年",BRTV青年[高清]
-# http://192.168.2.8:7000/rtp/228.1.1.199:8000
-#EXTINF:-1 tvg-name="BTV科教",BRTV纪实科教[高清]
+#EXTINF:-1 tvg-id="544384" tvg-name="BTV科教" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_JiShiKeJiao.png",BRTV纪实科教[高清]
 http://192.168.2.8:7000/rtp/228.1.1.196:8000
-#EXTINF:-1 tvg-name="卡酷动画",BRTV卡酷少儿[高清]
+#EXTINF:-1 tvg-id="586173" tvg-name="卡酷动画" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_KakuShaoEr.png",BRTV卡酷少儿[高清]
 http://192.168.2.8:7000/rtp/228.1.1.195:8000
-#EXTINF:-1 tvg-name="BTV体育",BRTV体育休闲[高清]
+#EXTINF:-1 tvg-id="545958" tvg-name="BTV体育" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_TiYuXiuXian.png",BRTV体育休闲[高清]
 http://192.168.2.8:7000/rtp/228.1.1.117:8000
-#EXTINF:-1 tvg-name="该频道节目单尚无",BRTV国际频道[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/BRTV/BRTV_International.png",BRTV国际频道[高清]
 http://192.168.2.8:7000/rtp/228.1.1.111:8000
 # #EXTINF:-1 tvg-name="该频道节目单尚无",BRTV 8K[8K]
 # http://192.168.2.8:7000/rtp/228.1.1.217:8002
-#EXTINF:-1 tvg-name="CCTV1",CCTV-1 综合[高清]
+#EXTINF:-1 tvg-id="589935" tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-1.png",CCTV-1 综合[高清]
 http://192.168.2.8:7000/rtp/228.1.1.28:8008
-#EXTINF:-1 tvg-name="CCTV2",CCTV-2 财经[高清]
+#EXTINF:-1 tvg-id="589936" tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-2.png",CCTV-2 财经[高清]
 http://192.168.2.8:7000/rtp/228.1.1.24:8084
-#EXTINF:-1 tvg-name="CCTV3",CCTV-3 综艺[高清]
+#EXTINF:-1 tvg-id="589937" tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-3.png",CCTV-3 综艺[高清]
 http://192.168.2.8:7000/rtp/228.1.1.191:8002
-#EXTINF:-1 tvg-name="CCTV4",CCTV-4 中文国际[高清]
+#EXTINF:-1 tvg-id="589938" tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-4.png",CCTV-4 中文国际[高清]
 http://192.168.2.8:7000/rtp/228.1.1.25:8092
-#EXTINF:-1 tvg-name="CCTV4EUO",CCTV-4 中文国际 欧洲[高清]
+#EXTINF:-1 tvg-id="589955" tvg-name="CCTV4EUO" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-4-EUO.png",CCTV-4 中文国际 欧洲[高清]
 http://192.168.2.8:7000/rtp/228.1.1.213:4220
-#EXTINF:-1 tvg-name="CCTV4AME",CCTV-4 中文国际 美洲[高清]
+#EXTINF:-1 tvg-id="589956" tvg-name="CCTV4AME" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-4-AME.png",CCTV-4 中文国际 美洲[高清]
 http://192.168.2.8:7000/rtp/228.1.1.203:4220
-#EXTINF:-1 tvg-name="CCTV5",CCTV-5 体育[高清]
+#EXTINF:-1 tvg-id="589939" tvg-name="CCTV5" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-5.png",CCTV-5 体育[高清]
 http://192.168.2.8:7000/rtp/228.1.1.192:8002
-#EXTINF:-1 tvg-name="CCTV5+",CCTV-5+ 体育赛事[高清]
+#EXTINF:-1 tvg-id="572145" tvg-name="CCTV5+" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-5+.png",CCTV-5+ 体育赛事[高清]
 http://192.168.2.8:7000/rtp/228.1.1.23:8004
-#EXTINF:-1 tvg-name="CCTV6",CCTV-6 电影[高清]
+#EXTINF:-1 tvg-id="589941" tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-6.png",CCTV-6 电影[高清]
 http://192.168.2.8:7000/rtp/228.1.1.193:8002
-#EXTINF:-1 tvg-name="CCTV7",CCTV-7 国防军事[高清]
+#EXTINF:-1 tvg-id="589942" tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-7.png",CCTV-7 国防军事[高清]
 http://192.168.2.8:7000/rtp/228.1.1.26:8104
-#EXTINF:-1 tvg-name="CCTV8",CCTV-8 电视剧[高清]
+#EXTINF:-1 tvg-id="589943" tvg-name="CCTV8" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-8.png",CCTV-8 电视剧[高清]
 http://192.168.2.8:7000/rtp/228.1.1.194:8002
-#EXTINF:-1 tvg-name="CCTV9",CCTV-9 纪录[高清]
+#EXTINF:-1 tvg-id="589944" tvg-name="CCTV9" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-9.png",CCTV-9 纪录[高清]
 http://192.168.2.8:7000/rtp/228.1.1.27:8112
-#EXTINF:-1 tvg-name="CCTV10",CCTV-10 科教[高清]
+#EXTINF:-1 tvg-id="589945" tvg-name="CCTV10" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-10.png",CCTV-10 科教[高清]
 http://192.168.2.8:7000/rtp/228.1.1.29:8116
-#EXTINF:-1 tvg-name="CCTV11",CCTV-11 戏曲[高清]
+#EXTINF:-1 tvg-id="589946" tvg-name="CCTV11" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-11.png",CCTV-11 戏曲[高清]
 http://192.168.2.8:7000/rtp/228.1.1.182:8120
-#EXTINF:-1 tvg-name="CCTV12",CCTV-12 社会与法[高清]
+#EXTINF:-1 tvg-id="589947" tvg-name="CCTV12" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-12.png",CCTV-12 社会与法[高清]
 http://192.168.2.8:7000/rtp/228.1.1.30:8124
-#EXTINF:-1 tvg-name="CCTV13",CCTV-13 新闻[高清]
+#EXTINF:-1 tvg-id="589948" tvg-name="CCTV13" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-13.png",CCTV-13 新闻[高清]
 http://192.168.2.8:7000/rtp/228.1.1.212:8128
-#EXTINF:-1 tvg-name="CCTV14",CCTV-14 少儿[高清]
+#EXTINF:-1 tvg-id="589949" tvg-name="CCTV14" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-14.png",CCTV-14 少儿[高清]
 http://192.168.2.8:7000/rtp/228.1.1.31:8132
-#EXTINF:-1 tvg-name="CCTV15",CCTV-15 音乐[高清]
+#EXTINF:-1 tvg-id="589950" tvg-name="CCTV15" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-15.png",CCTV-15 音乐[高清]
 http://192.168.2.8:7000/rtp/228.1.1.183:8136
-# #EXTINF:-1 tvg-name="CCTV16",CCTV-16 奥林匹克[超清HDR]
-# http://192.168.2.8:7000/rtp/228.1.1.218:8002
-# http://192.168.2.8:7000/rtp/228.1.1.216:8002 立体声
-# http://192.168.2.8:7000/rtp/228.1.1.216:8002 8K
-#EXTINF:-1 tvg-name="CCTV16",CCTV-16 奥林匹克[高清]
-http://192.168.2.8:7000/rtp/228.1.1.215:8002
-#EXTINF:-1 tvg-name="CCTV17",CCTV-17 农业农村[高清]
+#EXTINF:-1 tvg-id="589977" tvg-name="CCTV16" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-16.png",CCTV-16 奥林匹克[超清HDR]
+http://192.168.2.8:7000/rtp/228.1.1.69:8002
+# http://192.168.2.8:7000/rtp/228.1.1.216:8002
+#EXTINF:-1 tvg-id="589951" tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-17.png",CCTV-17 农业农村[高清]
 http://192.168.2.8:7000/rtp/228.1.1.181:8144
-#EXTINF:-1 tvg-name="CCTV4K",CCTV-4K 超高清[超清HDR]
-http://192.168.2.8:7000/rtp/228.1.1.227:2000
-# http://192.168.2.8:7000/rtp/228.1.1.52:2000
-#EXTINF:-1 tvg-name="该频道节目单尚无",4K超清[超清HDR]
+#EXTINF:-1 tvg-id="539634" tvg-name="CCTV4K" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CCTV-4K.png",CCTV-4K 超高清[超清HDR]
+http://192.168.2.8:7000/rtp/228.1.1.52:2000
+#EXTINF:-1 tvg-id="590009" tvg-name="求索记录" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/main/img/QiTa/HCRT_QiuSuoJiLu4K.png",求索记录4K[超清HDR]
+http://192.168.2.8:7000/rtp/228.1.1.67:8002
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_4KChaoQing.png",4K超清[超清HDR]
 http://192.168.2.8:7000/rtp/228.1.1.123:8001
-#EXTINF:-1 tvg-name="爱上4K",爱上4K[超清]
+#EXTINF:-1 tvg-name="爱上4K" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/AiShang4K.png",爱上4K[超清]
 http://192.168.2.8:7000/rtp/228.1.1.38:2000
-#EXTINF:-1 tvg-name="该频道节目单尚无",淘电影[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_TaoDianYing.png",淘电影[高清]
 http://192.168.2.8:7000/rtp/228.1.1.124:8001
-# http://192.168.2.8:7000/rtp/228.1.1.121:8002
 # #EXTINF:-1 tvg-name="该频道节目单尚无",每日影院[高清]
 # http://192.168.2.8:7000/rtp/228.1.1.120:8002
-#EXTINF:-1 tvg-name="该频道节目单尚无",重温经典[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_ChongWenJingDian.png",重温经典[高清]
 http://192.168.2.8:7000/rtp/228.1.1.237:8002
-#EXTINF:-1 tvg-name="CHC动作电影",CHC动作电影[高清]
+#EXTINF:-1 tvg-id="590004" tvg-name="CHC动作电影" tvg-logo="http://exml.51zmt.top:11111/tb1/qt/CHC1.jpg",CHC动作电影[高清]
 http://192.168.2.8:7000/rtp/228.1.1.238:7000
-#EXTINF:-1 tvg-name="该频道节目单尚无",星影[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_XingYing.png",星影[高清]
 http://192.168.2.8:7000/rtp/228.1.1.175:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",动作影院[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_DongZuoYingYuan.png",动作影院[高清]
 http://192.168.2.8:7000/rtp/228.1.1.173:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",光影[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_GuangYing.png",光影[高清]
 http://192.168.2.8:7000/rtp/228.1.1.165:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",喜剧影院[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_XiJuYingYuan.png",喜剧影院[高清]
 http://192.168.2.8:7000/rtp/228.1.1.172:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",家庭影院[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_JiaTingYingYuan.png",家庭影院[高清]
 http://192.168.2.8:7000/rtp/228.1.1.174:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",精选[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_JingXuan.png",精选[高清]
 http://192.168.2.8:7000/rtp/228.1.1.155:4120
-#EXTINF:-1 tvg-name="IPTV经典电影",经典电影[高清]
+#EXTINF:-1 tvg-name="IPTV经典电影" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_JingDianDianYing.png",经典电影[高清]
 http://192.168.2.8:7000/rtp/228.1.1.89:9024
 # #EXTINF:-1 tvg-name="上海纪实",纪实人文[高清]
 # http://192.168.2.8:7000/rtp/228.1.1.20:8060
-#EXTINF:-1 tvg-name="金鹰纪实",金鹰纪实[高清]
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/HuNan_JinYingJiShi.png",金鹰纪实[高清]
 http://192.168.2.8:7000/rtp/228.1.1.34:8156
+#EXTINF:-1 tvg-id="589957" tvg-name="环球旅游" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/main/img/QiTa/BRTV_HuanQiuLvYou.png",环球旅游[高清]
+http://192.168.2.8:7000/rtp/228.1.1.68:8002
 # #EXTINF:-1 tvg-name="全纪实",乐游[高清]
 # http://192.168.2.8:7000/rtp/228.1.1.234:8002
 # #EXTINF:-1 tvg-name="该频道节目单尚无",风尚生活[高清]
-#EXTINF:-1 tvg-name="该频道节目单尚无",地理[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_DiLi.png",地理[高清]
 http://192.168.2.8:7000/rtp/228.1.1.152:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",淘剧场[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_TaoJuChang.png",淘剧场[高清]
 http://192.168.2.8:7000/rtp/228.1.1.126:8001
-# http://192.168.2.8:7000/rtp/228.1.1.120:8002
 # #EXTINF:-1 tvg-name="该频道节目单尚无",幸福剧场[高清]
 # #EXTINF:-1 tvg-name="该频道节目单尚无",都市剧场[高清]
 # http://192.168.2.8:7000/rtp/228.1.1.231:8002
-#EXTINF:-1 tvg-name="该频道节目单尚无",淘娱乐[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_TaoYuLe.png",淘娱乐[高清]
 http://192.168.2.8:7000/rtp/228.1.1.133:8001
 # #EXTINF:-1 tvg-name="该频道节目单尚无",幸福娱乐[高清]
-#EXTINF:-1 tvg-name="该频道节目单尚无",淘Baby[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_TaoBABY.png",淘Baby[高清]
 http://192.168.2.8:7000/rtp/228.1.1.128:8001
-#EXTINF:-1 tvg-name="该频道节目单尚无",萌宠TV[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_MengChongTV.png",萌宠TV[高清]
 http://192.168.2.8:7000/rtp/228.1.1.135:8002
 # #EXTINF:-1 tvg-name="该频道节目单尚无",动漫秀场[高清]
 # http://192.168.2.8:7000/rtp/228.1.1.232:8002
-#EXTINF:-1 tvg-name="湖南卫视",湖南卫视[超清HDR]
+#EXTINF:-1 tvg-id="545960" tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HuNan.png",湖南卫视[超清HDR]
 http://192.168.2.8:7000/rtp/228.1.1.40:3002
-#EXTINF:-1 tvg-name="东方卫视",东方卫视[超清HDR]
+#EXTINF:-1 tvg-id="545959" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/DongFang.png",东方卫视[超清HDR]
 http://192.168.2.8:7000/rtp/228.1.1.43:3006
-#EXTINF:-1 tvg-name="浙江卫视",浙江卫视[超清HDR]
-http://192.168.2.8:7000/rtp/228.1.1.45:3004
-#EXTINF:-1 tvg-name="江苏卫视",江苏卫视[超清HDR]
+#EXTINF:-1 tvg-id="545963" tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/JiangSu.png",江苏卫视[超清HDR]
 http://192.168.2.8:7000/rtp/228.1.1.41:3002
-#EXTINF:-1 tvg-name="深圳卫视",深圳卫视[超清HDR]
-http://192.168.2.8:7000/rtp/228.1.1.240:2000
-# http://192.168.2.8:7000/rtp/228.1.1.55:2000
-#EXTINF:-1 tvg-name="广东卫视",广东卫视[超清HDR]
-http://192.168.2.8:7000/rtp/228.1.1.241:2000
-# http://192.168.2.8:7000/rtp/228.1.1.54:2000
-#EXTINF:-1 tvg-name="山东卫视",山东卫视[超清HDR]
+#EXTINF:-1 tvg-id="545962" tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ZheJiang.png",浙江卫视[超清HDR]
+http://192.168.2.8:7000/rtp/228.1.1.45:3004
+#EXTINF:-1 tvg-id="545961" tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ShanDong.png",山东卫视[超清HDR]
 http://192.168.2.8:7000/rtp/228.1.1.46:3006
-#EXTINF:-1 tvg-name="四川卫视",四川卫视[超清HDR]
+#EXTINF:-1 tvg-id="545979" tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ShenZhen.png",深圳卫视[超清HDR]
+http://192.168.2.8:7000/rtp/228.1.1.55:2000
+#EXTINF:-1 tvg-id="545980" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/SiChuan.png",四川卫视[超清HDR]
 http://192.168.2.8:7000/rtp/228.1.1.47:3000
-# #EXTINF:-1 tvg-name="湖南卫视",湖南卫视[高清]
-# http://192.168.2.8:7000/rtp/228.1.1.33:8012
-# #EXTINF:-1 tvg-name="东方卫视",东方卫视[高清]
-# http://192.168.2.8:7000/rtp/228.1.1.39:8032
-# #EXTINF:-1 tvg-name="浙江卫视",浙江卫视[高清]
-# http://192.168.2.8:7000/rtp/228.1.1.13:8036
-# #EXTINF:-1 tvg-name="江苏卫视",江苏卫视[高清]
-# http://192.168.2.8:7000/rtp/228.1.1.37:8028
-# #EXTINF:-1 tvg-name="深圳卫视",深圳卫视[高清]
-# http://192.168.2.8:7000/rtp/228.1.1.36:8020
-# #EXTINF:-1 tvg-name="广东卫视",广东卫视[高清]
-# http://192.168.2.8:7000/rtp/228.1.1.17:8048
-#EXTINF:-1 tvg-name="安徽卫视",安徽卫视[高清]
+#EXTINF:-1 tvg-id="545964" tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/GuangDong.png",广东卫视[超清HDR]
+http://192.168.2.8:7000/rtp/228.1.1.54:2000
+#EXTINF:-1 tvg-id="545981" tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/TianJin.png",天津卫视[超清HDR]
+http://192.168.2.8:7000/rtp/228.1.1.79:3012
+#EXTINF:-1 tvg-id="545968" tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/LiaoNing.png",辽宁卫视[超清HDR]
+http://192.168.2.8:7000/rtp/228.1.1.75:3008
+#EXTINF:-1 tvg-id="545976" tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/JiangXi.png",江西卫视[超清HDR]
+http://192.168.2.8:7000/rtp/228.1.1.78:3010
+#EXTINF:-1 tvg-id="545975" tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ChongQing.png",重庆卫视[超清HDR]
+http://192.168.2.8:7000/rtp/228.1.1.76:3010
+#EXTINF:-1 tvg-id="545983" tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/GuiZhou.png",贵州卫视[超清HDR]
+http://192.168.2.8:7000/rtp/228.1.1.74:3008
+#EXTINF:-1 tvg-id="545966" tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/AnHui.png",安徽卫视[高清]
 http://192.168.2.8:7000/rtp/228.1.1.21:8064
-#EXTINF:-1 tvg-name="天津卫视",天津卫视[高清]
-http://192.168.2.8:7000/rtp/228.1.1.15:1234
-#EXTINF:-1 tvg-name="重庆卫视",重庆卫视[高清]
-http://192.168.2.8:7000/rtp/228.1.1.210:8160
-# #EXTINF:-1 tvg-name="山东卫视",山东卫视[高清]
-# http://192.168.2.8:7000/rtp/228.1.1.18:8052
-#EXTINF:-1 tvg-name="黑龙江卫视",黑龙江卫视[高清]
+#EXTINF:-1 tvg-id="545986" tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HeiLongJiang.png",黑龙江卫视[高清]
 http://192.168.2.8:7000/rtp/228.1.1.35:8016
-#EXTINF:-1 tvg-name="河北卫视",河北卫视[高清]
+#EXTINF:-1 tvg-id="545984" tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HeBei.png",河北卫视[高清]
 http://192.168.2.8:7000/rtp/228.1.1.187:8072
-#EXTINF:-1 tvg-name="河南卫视",河南卫视[高清]
+#EXTINF:-1 tvg-id="545985" tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HeNan.png",河南卫视[高清]
 http://192.168.2.8:7000/rtp/228.1.1.236:8184
-#EXTINF:-1 tvg-name="辽宁卫视",辽宁卫视[高清]
-http://192.168.2.8:7000/rtp/228.1.1.19:8056
-#EXTINF:-1 tvg-name="湖北卫视",湖北卫视[高清]
+#EXTINF:-1 tvg-id="545978" tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ShaanXi.png",陕西卫视[高清]
+http://192.168.2.8:7000/rtp/228.1.1.72:8220
+#EXTINF:-1 tvg-id="545987" tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HuBei.png",湖北卫视[高清]
 http://192.168.2.8:7000/rtp/228.1.1.16:8044
-#EXTINF:-1 tvg-name="吉林卫视",吉林卫视[高清]
+#EXTINF:-1 tvg-id="545988" tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/JiLin.png",吉林卫视[高清]
 http://192.168.2.8:7000/rtp/228.1.1.214:8172
-#EXTINF:-1 tvg-name="贵州卫视",贵州卫视[高清]
-http://192.168.2.8:7000/rtp/228.1.1.188:8076
-#EXTINF:-1 tvg-name="东南卫视",东南卫视[高清]
+#EXTINF:-1 tvg-id="545965" tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/DongNan.png",东南卫视[高清]
 http://192.168.2.8:7000/rtp/228.1.1.185:8148
-#EXTINF:-1 tvg-name="江西卫视",江西卫视[高清]
-http://192.168.2.8:7000/rtp/228.1.1.211:8164
-#EXTINF:-1 tvg-name="甘肃卫视",甘肃卫视[高清]
+#EXTINF:-1 tvg-id="545967" tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/GanSu.png",甘肃卫视[高清]
 http://192.168.2.8:7000/rtp/228.1.1.242:8180
-#EXTINF:-1 tvg-name="兵团卫视",兵团卫视[高清]
+#EXTINF:-1 tvg-id="545969" tvg-name="旅游卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HaiNan.png",海南卫视[高清]
+http://192.168.2.8:7000/rtp/228.1.1.71:8228
+#EXTINF:-1 tvg-id="545992" tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/BingTuan.png",兵团卫视[高清]
 http://192.168.2.8:7000/rtp/228.1.1.243:8196
-#EXTINF:-1 tvg-name="宁夏卫视",宁夏卫视[高清]
+#EXTINF:-1 tvg-id="545971" tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/NingXia.png",宁夏卫视[高清]
 http://192.168.2.8:7000/rtp/228.1.1.244:8212
-#EXTINF:-1 tvg-name="新疆卫视",新疆卫视[高清]
+#EXTINF:-1 tvg-id="545970" tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/NeiMengGu.png",内蒙古卫视[高清]
+http://192.168.2.8:7000/rtp/228.1.1.73:8224
+#EXTINF:-1 tvg-id="545991" tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/XinJiang.png",新疆卫视[高清]
 http://192.168.2.8:7000/rtp/228.1.1.246:8192
-#EXTINF:-1 tvg-name="西藏卫视",西藏卫视[高清]
+#EXTINF:-1 tvg-id="545990" tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/XiZang.png",西藏卫视[高清]
 http://192.168.2.8:7000/rtp/228.1.1.245:8188
-#EXTINF:-1 tvg-name="旅游卫视",海南卫视
-http://192.168.2.8:7000/rtp/228.1.1.81:8304
-#EXTINF:-1 tvg-name="云南卫视",云南卫视
+#EXTINF:-1 tvg-id="545974" tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/YunNan.png",云南卫视
 http://192.168.2.8:7000/rtp/228.1.1.44:8108
-#EXTINF:-1 tvg-name="厦门卫视",厦门卫视
+#EXTINF:-1 tvg-id="545973" tvg-name="厦门卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/XiaMen.png",厦门卫视
 http://192.168.2.8:7000/rtp/228.1.1.176:4120
-# #EXTINF:-1 tvg-name="四川卫视",四川卫视
-# http://192.168.2.8:7000/rtp/228.1.1.77:8288
 # #EXTINF:-1 tvg-name="南方卫视",大湾区卫视
 # http://192.168.2.8:7000/rtp/228.1.1.142:8002
-#EXTINF:-1 tvg-name="山西卫视",山西卫视
+#EXTINF:-1 tvg-id="545977" tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ShanXi.png",山西卫视
 http://192.168.2.8:7000/rtp/228.1.1.58:8172
-#EXTINF:-1 tvg-name="广西卫视",广西卫视
+#EXTINF:-1 tvg-id="545982" tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/GuangXi.png",广西卫视
 http://192.168.2.8:7000/rtp/228.1.1.80:8300
-#EXTINF:-1 tvg-name="三沙卫视",三沙卫视
+#EXTINF:-1 tvg-id="539632" tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/SanSha.png",三沙卫视
 http://192.168.2.8:7000/rtp/228.1.1.186:4120
-#EXTINF:-1 tvg-name="陕西卫视",陕西卫视
-http://192.168.2.8:7000/rtp/228.1.1.53:8140
-#EXTINF:-1 tvg-name="青海卫视",青海卫视
+#EXTINF:-1 tvg-id="545972" tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/QingHai.png",青海卫视
 http://192.168.2.8:7000/rtp/228.1.1.60:8184
-#EXTINF:-1 tvg-name="内蒙古卫视",内蒙古卫视
-http://192.168.2.8:7000/rtp/228.1.1.59:8176
-#EXTINF:-1 tvg-name="该频道节目单尚无",朝阳融媒[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_ChaoYang.png",朝阳融媒[高清]
 http://192.168.2.8:7000/rtp/228.1.1.140:8001
-#EXTINF:-1 tvg-name="该频道节目单尚无",通州融媒[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_TongZhou.png",通州融媒[高清]
 http://192.168.2.8:7000/rtp/228.1.1.63:8002
-#EXTINF:-1 tvg-name="该频道节目单尚无",密云电视台[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_MiYun.png",密云电视台[高清]
 http://192.168.2.8:7000/rtp/228.1.1.62:8002
-#EXTINF:-1 tvg-name="该频道节目单尚无",房山电视台[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_FangShan.png",房山电视台[高清]
 http://192.168.2.8:7000/rtp/228.1.1.139:8001
-#EXTINF:-1 tvg-name="该频道节目单尚无",门头沟电视台[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_MenTouGou.png",门头沟电视台[高清]
 http://192.168.2.8:7000/rtp/228.1.1.64:8002
-#EXTINF:-1 tvg-name="该频道节目单尚无",平谷融媒[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_PingGu.png",平谷融媒[高清]
 http://192.168.2.8:7000/rtp/228.1.1.50:8002
-#EXTINF:-1 tvg-name="该频道节目单尚无",延庆电视台
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/QuXian_YanQing.png",延庆电视台
 http://192.168.2.8:7000/rtp/228.1.1.219:8002
 # #EXTINF:-1 tvg-name="该频道节目单尚无",法治天地[高清]
 # http://192.168.2.8:7000/rtp/228.1.1.230:8002
-#EXTINF:-1 tvg-name="中国交通频道",中国交通[高清]
+#EXTINF:-1 tvg-name="中国交通频道" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/ZhongGuoJiaoTong.png",中国交通[高清]
 http://192.168.2.8:7000/rtp/228.1.1.222:8002
-#EXTINF:-1 tvg-name="IPTV少儿动画",少儿动画[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/332ac86bb4aa1b071734d0d9dddc03ca57af4cbc/img/QiTa/HuNan_ChaPinDao.png",中国天气[高清]
+http://192.168.2.8:7000/rtp/228.1.1.145:8002
+#EXTINF:-1 tvg-name="IPTV少儿动画" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_ShaoErDongHua.png",少儿动画[高清]
 http://192.168.2.8:7000/rtp/228.1.1.83:9000
-#EXTINF:-1 tvg-name="该频道节目单尚无",动画[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_DongHua.png",动画[高清]
 http://192.168.2.8:7000/rtp/228.1.1.161:4120
-#EXTINF:-1 tvg-name="IPTV热播剧场",热播剧场[高清]
+#EXTINF:-1 tvg-name="IPTV热播剧场" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_ReBoJuChang.png",热播剧场[高清]
 http://192.168.2.8:7000/rtp/228.1.1.88:9020
-#EXTINF:-1 tvg-name="该频道节目单尚无",军旅剧场[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_JunLvJuChang.png",军旅剧场[高清]
 http://192.168.2.8:7000/rtp/228.1.1.149:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",古装剧场[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_GuZhuangJuChang.png",古装剧场[高清]
 http://192.168.2.8:7000/rtp/228.1.1.150:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",城市剧场[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_ChengShiJuChang.png",城市剧场[高清]
 http://192.168.2.8:7000/rtp/228.1.1.148:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",武侠剧场[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_WuXiaJuChang.png",武侠剧场[高清]
 http://192.168.2.8:7000/rtp/228.1.1.171:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",魅力时尚[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_MeiLiShiShang.png",魅力时尚[高清]
 http://192.168.2.8:7000/rtp/228.1.1.86:9012
-#EXTINF:-1 tvg-name="该频道节目单尚无",高网[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/72e2d7dc7def2a928e345abda7cbc4a0df47a534/img/QiTa/IPTV_GaoWang.png",红色影院[高清]
 http://192.168.2.8:7000/rtp/228.1.1.169:4120
-#EXTINF:-1 tvg-name="CGTN",CGTN 新闻[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/main/img/QiTa/IPTV_JingDianJuChang.png",经典剧场[高清]
+http://192.168.2.8:7000/rtp/228.1.1.166:4120
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN.png",CGTN 新闻[高清]
 http://192.168.2.8:7000/rtp/228.1.1.204:4220
-#EXTINF:-1 tvg-name="CGTNDocumentary",CGTN 记录[高清]
+#EXTINF:-1 tvg-id="544390" tvg-name="CGTNDocumentary" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Doc.png",CGTN 记录[高清]
 http://192.168.2.8:7000/rtp/228.1.1.205:4220
-#EXTINF:-1 tvg-name="该频道节目单尚无",CGTN 西班牙语[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Espanol.png",CGTN 西班牙语[高清]
 http://192.168.2.8:7000/rtp/228.1.1.206:4220
-#EXTINF:-1 tvg-name="该频道节目单尚无",CGTN 法语[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Francis.png",CGTN 法语[高清]
 http://192.168.2.8:7000/rtp/228.1.1.207:4220
-#EXTINF:-1 tvg-name="该频道节目单尚无",CGTN 阿拉伯语[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Arabic.png",CGTN 阿拉伯语[高清]
 http://192.168.2.8:7000/rtp/228.1.1.208:4220
-#EXTINF:-1 tvg-name="该频道节目单尚无",CGTN 俄语[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Russian.png",CGTN 俄语[高清]
 http://192.168.2.8:7000/rtp/228.1.1.209:4220
-#EXTINF:-1 tvg-name="该频道节目单尚无",睛彩竞技[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiJingJi.png",睛彩竞技[高清]
 http://192.168.2.8:7000/rtp/228.1.1.223:8002
-#EXTINF:-1 tvg-name="该频道节目单尚无",睛彩篮球[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiLanQiu.png",睛彩篮球[高清]
 http://192.168.2.8:7000/rtp/228.1.1.224:8002
-#EXTINF:-1 tvg-name="该频道节目单尚无",睛彩青少[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiQingShao.png",睛彩青少[高清]
 http://192.168.2.8:7000/rtp/228.1.1.225:8002
-#EXTINF:-1 tvg-name="该频道节目单尚无",睛彩广场舞[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiGuangChangWu.png",睛彩广场舞[高清]
 http://192.168.2.8:7000/rtp/228.1.1.226:8002
 # #EXTINF:-1 tvg-name="该频道节目单尚无",魅力足球[高清]
 # http://192.168.2.8:7000/rtp/228.1.1.233:8002
-#EXTINF:-1 tvg-name="茶频道",茶频道[高清]
-http://192.168.2.8:7000/rtp/228.1.1.145:8002
+# #EXTINF:-1 tvg-name="茶频道",茶频道[高清]
+# http://192.168.2.8:7000/rtp/228.1.1.145:8002
 # #EXTINF:-1 tvg-name="该频道节目单尚无",体育赛事[高清]
 # #EXTINF:-1 tvg-name="该频道节目单尚无",淘精彩[高清]
 # http://192.168.2.8:7000/rtp/228.1.1.202:8002
-#EXTINF:-1 tvg-name="快乐垂钓",快乐垂钓[高清]
+#EXTINF:-1 tvg-id="589953" tvg-name="快乐垂钓" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/332ac86bb4aa1b071734d0d9dddc03ca57af4cbc/img/QiTa/HuNan_KuaiLeChuiDiao.png",四海钓鱼[高清]
 http://192.168.2.8:7000/rtp/228.1.1.144:8002
 # #EXTINF:-1 tvg-name="生活时尚",生活时尚[高清]
 # http://192.168.2.8:7000/rtp/228.1.1.228:8002
@@ -284,47 +264,47 @@ http://192.168.2.8:7000/rtp/228.1.1.144:8002
 # http://192.168.2.8:7000/rtp/228.1.1.229:8002
 # #EXTINF:-1 tvg-name="该频道节目单尚无",金色学堂[高清]
 # http://192.168.2.8:7000/rtp/228.1.1.235:8002
-#EXTINF:-1 tvg-name="该频道节目单尚无",解密[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_JieMi.png",解密[高清]
 http://192.168.2.8:7000/rtp/228.1.1.156:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",军事[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_JunShi.png",军事[高清]
 http://192.168.2.8:7000/rtp/228.1.1.157:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",国学[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_GuoXue.png",国学[高清]
 http://192.168.2.8:7000/rtp/228.1.1.158:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",墨宝[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_MoBao.png",墨宝[高清]
 http://192.168.2.8:7000/rtp/228.1.1.164:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",好学生[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_HaoXueSheng.png",好学生[高清]
 http://192.168.2.8:7000/rtp/228.1.1.162:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",戏曲[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_XiQu.png",戏曲[高清]
 http://192.168.2.8:7000/rtp/228.1.1.159:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",早教[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_ZaoJiao.png",早教[高清]
 http://192.168.2.8:7000/rtp/228.1.1.160:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",武术[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_WuShu.png",武术[高清]
 http://192.168.2.8:7000/rtp/228.1.1.168:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",爱生活[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_AiShengHuo.png",爱生活[高清]
 http://192.168.2.8:7000/rtp/228.1.1.167:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",美人[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_MeiRen.png",美人[高清]
 http://192.168.2.8:7000/rtp/228.1.1.154:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",美妆[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_MeiZhuang.png",美妆[高清]
 http://192.168.2.8:7000/rtp/228.1.1.153:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",足球[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_ZuQiu.png",足球[高清]
 http://192.168.2.8:7000/rtp/228.1.1.170:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",鉴赏[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_JianShang.png",鉴赏[高清]
 http://192.168.2.8:7000/rtp/228.1.1.163:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",音乐现场[高清]
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_YinYueXianChang.png",音乐现场[高清]
 http://192.168.2.8:7000/rtp/228.1.1.151:4120
-#EXTINF:-1 tvg-name="中国教育1台",CETV1[高清]
+#EXTINF:-1 tvg-id="589995" tvg-name="中国教育1台" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CETV-1.png",CETV1[高清]
 http://192.168.2.8:7000/rtp/228.1.1.32:8152
-#EXTINF:-1 tvg-name="中国教育2台",CETV2
+#EXTINF:-1 tvg-id="589996" tvg-name="中国教育2台" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CETV-2.png",CETV2
 http://192.168.2.8:7000/rtp/228.1.1.97:4120
 # #EXTINF:-1 tvg-name="中国教育3台",CETV3
 # http://192.168.2.8:7000/rtp/228.1.1.98:4120
-#EXTINF:-1 tvg-name="中国教育4台",CETV4
+#EXTINF:-1 tvg-id="544267" tvg-name="中国教育4台" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CETV-4.png",CETV4
 http://192.168.2.8:7000/rtp/228.1.1.99:4120
-#EXTINF:-1 tvg-name="该频道节目单尚无",金鹰卡通
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/HuNan_JinYingKaTong.png",金鹰卡通
 http://192.168.2.8:7000/rtp/228.1.1.92:9252
-#EXTINF:-1 tvg-name="嘉佳卡通",嘉佳卡通
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/JiaJiaKaTong.png",嘉佳卡通
 http://192.168.2.8:7000/rtp/228.1.1.93:9268
-#EXTINF:-1 tvg-name="该频道节目单尚无",山东教育
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/ShanDongJiaoYu.png",山东教育
 http://192.168.2.8:7000/rtp/228.1.1.96:4120
 # #EXTINF:-1 tvg-name="该频道节目单尚无",财富天下
 # http://192.168.2.8:7000/rtp/228.1.1.90:9136
