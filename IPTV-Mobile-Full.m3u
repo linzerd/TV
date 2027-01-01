@@ -283,7 +283,7 @@ http://192.168.2.8:7000/rtp/228.1.1.46:3006
 http://192.168.2.8:7000/rtp/228.1.1.47:3000
 #EXTINF:-1 channel-number="421" tvg-id="421" tvg-name="北京卫视4K超高清" tvg-logo="https://gh-proxy.com/raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/BeiJing.png" group-title="卫视超高清" zz-definition="UHD" zz-raw-name="BRTV北京卫视超高清HDR",北京卫视4K[HDR]
 http://192.168.2.8:7000/rtp/228.1.1.235:8002
-#EXTINF:-1 channel-number="36" tvg-id="36" tvg-name="求索4K" group-title="超高清" zz-definition="UHD",求索记录4K[超清HDR]
+#EXTINF:-1 channel-number="36" tvg-id="36" tvg-name="求索4K" group-title="卫视超高清" zz-definition="UHD",求索记录4K[超清HDR]
 http://192.168.2.8:7000/rtp/228.1.1.67:8002
 #EXTINF:-1 channel-number="323" tvg-id="323" tvg-name="环球旅游" group-title="付费" zz-definition="HD",环球旅游[高清]
 http://192.168.2.8:7000/rtp/228.1.1.68:8002
